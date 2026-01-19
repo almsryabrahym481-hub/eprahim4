@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ebrahim properties</title>
+    <link rel="stylesheet" href="Houses_style.css">
+</head>
+<body>
+ <header>
+    <div class="motto"></div>
+    <nav>
+        <ul>
+            <li><a href="../MY_broject/HOME.html">HOME</a></li>
+            <li><a href="../MY_broject/Abut.html">Abute</a></li>
+            <li><a href="../MY_broject/Houses.html">Houses</a></li>
+            <li><a href="../MY_broject/Apartments.html">Apartments</a></li>
+            <li><a href="../MY_broject/ConnectWithUs.html">ConnectWithUs</a></li>
+        </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="good">
+        <h1>Classy Houses</h1>
+        <p>Here we will present to you the best Houses around the world</p>
+    </div>
+    <h2>The Best Houses <span class="simbol">&</span> in American</h2>
+    <div class="container1">
+    <div class="card card1">aaaaaaa</div>
+    <div class="card card2">aaaaaaa</div>
+</div>
+<button type="button">Inter To Buy</button>
+<hr>
+<h2>The Best Houses <span class="simbol">&</span> in Switzerland</h2>
+    <div class="container2">
+    <div class="card card1">aaaaaaa</div>
+    <div class="card card2">aaaaaaa</div>
+</div>
+<button type="button">Inter To Buy</button>  
+<hr> 
+ <div class="bad">
+        <h1>Medium Houses of sophisrication</h1>
+        <p>Here we will show houses for people with middle income</p>
+    </div>
+    <h2>Medium sophisrication houses <span class="simbol">&</span> in American</h2>
+    <div class="container3">
+    <div class="card card1">aaaaaaa</div>
+    <div class="card card2">aaaaaaa</div>
+</div>
+<button type="button">Inter To Buy</button>
+<hr>
+<h2>Medium sophisrication houses <span class="simbol">&</span> in Switzerland</h2>
+    <div class="container4">
+    <div class="card card1">aaaaaaa</div>
+    <div class="card card2">aaaaaaa</div>
+</div>
+<button type="button">Inter To Buy</button>  
+<hr>   
+  </main> 
+  <aside>
+    <h2>The best houses for celebrities is the house of Cristiano Ronaldo <span>&</span> and the house of Leonal Messi</h2>
+    <div class="asidcard">
+        <div class="card card1">
+            <div class="cardbb"></div>
+            <div class="cardtt"></div>
+        </div>
+        <div class="card card2">
+          <div class="cardbb"></div>
+            <div class="cardtt"></div>  
+        </div>
+    </div>
+  </aside>
+  <footer>
+    <p>&copy; <span>2026</span> All righte reserved / made by Eprahim AL_masri</p>
+  </footer>    
+</body>
+</html>

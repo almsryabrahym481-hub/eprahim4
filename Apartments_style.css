@@ -1,0 +1,289 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    clear: #fff;
+}
+body{
+    height:100vh;
+    font-family: sans-serif;
+    padding:8px;
+    /* background-color: #000; */
+    background-color:rgb(27, 26, 26);
+}
+header{
+display: flex;
+justify-content: space-between;
+height: 12%;
+background-image:linear-gradient(to right,black,rgb(144, 8, 8));
+}
+.motto{
+    width: 25%;
+    background-image:url('Pictures/logo_1.png');
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+}
+nav{
+    width: 75%;
+}
+nav ul{
+    display: flex;
+    justify-content:end;
+    padding-top:30px;
+    gap:100px;
+    list-style:none;
+}
+nav ul li a{
+    text-decoration: none;
+    font-weight: 900;
+    font-size:20px;
+    color: #000;
+}
+nav ul li a:hover{
+    color:rgb(197, 18, 18);
+}
+nav ul li{
+    transition:0.5s;
+}
+nav ul li:hover{
+    transform: scale(1.2);
+}
+main{
+    height:330%;
+    /* background-color: aqua; */
+     background-color:rgb(27, 26, 26);
+
+}
+main .good h1{
+    margin:25px 0 0 640px;
+    font-size:40px;
+    font-weight: 900;
+    font-family: serif;
+    color:whitesmoke;
+}
+main .good p{
+    margin:10px 0 0 490px;
+    font-size: 20px;
+    font-weight: 600;
+    color:whitesmoke;
+}
+h2{
+    padding:10px;
+    font-size:30px;
+    color: whitesmoke;
+}
+.simbol{
+    font-size:40px;
+    color: #d56d1d;
+}
+main .container1{
+    display: flex;
+    justify-content:center;
+    /* background-color: #d56d1d; */
+    /* gap: 100px; */
+}
+main  button{
+    background-color: #cc5800;
+    padding:15px 70px;
+    margin:20px 0 20px 642px;
+    color: #000;
+    border-radius:20px;
+    border: none;
+}
+ main button:hover{
+     transition:0.5s;
+}
+main button:hover{
+    background-color:transparent;
+    border:3px solid whitesmoke;
+    color: #fff;
+}
+main .container1 .card{
+    /* background-color: #a7f974; */
+    width:698px;
+    height:400px;
+    margin: 0px 8px;
+}
+main .container1 .card2{
+     padding:15px;
+    font-size: 18px;
+    font-weight: 700;
+    color:whitesmoke;
+    text-align: justify;
+}
+main .container2{
+    display: flex;
+    justify-content:center;
+    /* background-color: #d56d1d;
+    gap: 100px; */
+}
+main .container2 .card{
+    /* background-color: #a7f974; */
+    width:698px;
+    height:400px;
+    margin: 0px 8px;
+}
+main .container2 .card1{
+     padding:15px;
+    font-size: 18px;
+    font-weight: 700;
+    color:whitesmoke;
+    text-align: justify;
+}
+main .container2 .card2{
+background-image: url('Pictures/1768339459910.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+}
+main .container3{
+    display: flex;
+    justify-content:center;
+    /* background-color: #d56d1d; */
+    /* gap: 100px; */
+}
+main .container3 .card{
+    /* background-color: #a7f974; */
+    width:698px;
+    height:400px;
+    margin: 0px 8px;
+}
+main .container3 .card1{
+    background-image: url('Pictures/1768340900283.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+}
+main .container3 .card2{
+     padding:15px;
+    font-size: 18px;
+    font-weight: 700;
+    color:whitesmoke;
+    text-align: justify;
+}
+main .container4{
+    display: flex;
+    justify-content:center;
+    /* background-color: #d56d1d; */
+    /* gap: 100px; */
+}
+main .container4 .card{
+    /* background-color: #a7f974; */
+    width:698px;
+    height:400px;
+    margin: 0px 8px;
+}
+main .container4 .card1{
+     padding:15px;
+    font-size: 18px;
+    font-weight: 700;
+    color:whitesmoke;
+    text-align: justify;
+}
+main .container4 .card2{
+    background-image: url('Pictures/1768341040497.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+}
+main .bad h1{
+     margin:25px 0 0 465px;
+    font-size:40px;
+    font-weight: 900;
+    font-family: serif;
+    color:whitesmoke;
+}
+main .bad p{
+    margin:10px 0 0 500px;
+    font-size: 18px;
+    font-weight: 600;
+    color:whitesmoke;
+}
+
+aside{
+    height:114%;
+    /* background-color: blueviolet; */
+    background-color:rgb(27, 26, 26);
+
+}
+aside h2{
+    font-weight: 750;
+}
+aside span{
+    font-size:40px;
+    color:#cc5800;
+}
+aside .asidcard{
+    display: flex;
+    flex-direction: column;
+    /* background-color: brown; */
+    height:100vh;
+    justify-content: center;
+    padding:15px;
+    gap:50px;
+}
+aside .asidcard .card{
+    height:100%;
+    width:100%;
+    /* border-radius: 20px; */
+    margin-left:70px;
+}
+aside .asidcard .card1{
+    display: flex;
+}
+aside .asidcard .card1 .cardbb{
+    height:100%;
+    width:30%;
+    background-image:url('Pictures/mohammedimge.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius:20px 0px 0px 20px;
+}
+aside .asidcard .card1 .cardtt{
+      height:100%;
+    width:60%;
+    /* padding: 17px; */
+    border-radius:0px 20px 20px 0px;
+    background-image:url('Pictures/mohammedhous2.jpg');
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+}
+
+aside .asidcard .card2{
+    display: flex;
+    margin-bottom: 10px;
+}
+aside .asidcard .card2 .cardbb{
+    height:100%;
+    width:30%;
+    background-image:url('Pictures/ironmanimge.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding:10px;
+    border-radius:20px 0px 0px 20px;
+}
+aside .asidcard .card2 .cardtt{
+      height:100%;
+    width:60%;
+    padding: 15px;
+    border-radius:0px 20px 20px 0px;
+    background-image:url('Pictures/ironmanhous.png');
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+footer{
+border-radius:20px;
+height: 4%;
+margin-top: 3px;
+display: flex;
+justify-content: center;
+padding-top:6px;
+/* background-color: #cc5800; */
+background-image:linear-gradient(to right,black,rgb(144, 8, 8));
+}  
+
+

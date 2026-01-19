@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: sans-serif;
+   color: aliceblue;
+}
+body{
+    background-image:linear-gradient(to top,#00000080,#0000008e)
+    , url('Pictures/eprahim1.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+     padding:15px;
+}
+header{
+display: flex;
+justify-content: space-between;
+height: 12%;
+}
+.motto{
+    width: 25%;
+    background-image:url('Pictures/logo_1.png');
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+}
+nav{
+    width: 75%;
+}
+nav ul{
+    display: flex;
+    justify-content:end;
+    padding-top:30px;
+    gap:100px;
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    font-weight: 900;
+    font-size:20px;
+    color:whitesmoke;
+}
+nav ul li a:hover{
+    color:rgb(77, 14, 14);
+}
+nav ul li{
+    transition:0.5s;
+}
+nav ul li:hover{
+    transform: scale(1.4);
+}
+main{
+height: 90%;
+text-align: center;
+padding-top: 240px;
+}
+main h1{
+    font-size: 80px;
+}
+main p{
+    font-size: 24px;
+}
+main button{
+    width: 20%;
+    height:50px;
+    margin-top: 17px;
+    border-radius:20px;
+    color: #00000080;
+    font-weight: 700;
+}
+main button:hover{
+    background-color: transparent;
+    border: 3px solid #fff;
+    color: #fff;
+    font-weight: 700;
+    transition:0.5s;
+}
+aside{
+    height:60%;
+    display: flex;
+    gap:10%;  
+    justify-content: center;
+    align-items: end; 
+}
+.card{
+width:260px;
+height:290px;
+background-color: #fff;
+border-radius: 20px;
+}
+.card:hover{
+    transition:0.5s;
+}
+.card:hover{
+    transform: translate(0,-20px);
+}
+ .pectuer{
+    width: 100%;
+    height: 50%;
+    border-radius: 20px 20px 0 0px;
+    background-image:url('Pictures/eprahim3.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;}
+.slice{
+  width: 100%;
+  height: 50%;
+  border-radius:0 0 20px 20px;
+    color: #000000d2;
+    padding: 10px;
+    font-size: 25px;
+}
+h2{
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+    padding-top:50px;
+}
+span{
+    color: burlywood;
+}
+/* .card1{
+}
+.card2{
+}
+.card3{
+} */
+footer{ 
+    background-image:linear-gradient(to right,#C9A24D,black);
+border-radius:20px;
+height: 4%;
+margin-top: 3px;
+display: flex;
+justify-content: center;
+padding-top:6px;
+}

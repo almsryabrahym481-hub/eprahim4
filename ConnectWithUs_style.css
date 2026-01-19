@@ -1,0 +1,334 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    height:100vh;
+    background-image:linear-gradient(to top, #00000071,#00000084)
+    ,url('Pictures/eprahimxxx.png');
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: whitesmoke;
+}
+header{
+display: flex;
+justify-content: space-between;
+height: 12%;
+/* background-image:linear-gradient(to right,black,rgb(144, 8, 8)); */
+/* margin-bottom: -25px; */
+}
+.motto{
+    width: 25%;
+    background-image:url('Pictures/logo_1.png');
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+}
+nav{
+    width: 75%;
+}
+nav ul{
+    display: flex;
+    justify-content:end;
+    padding-top:30px;
+    gap:100px;
+    list-style:none;
+}
+nav ul li a{
+    text-decoration: none;
+    font-weight: 900;
+    font-size:20px;
+    color:whitesmoke;
+}
+nav ul li a:hover{
+    color:rgb(197, 18, 18);
+}
+nav ul li{
+    transition:0.5s;
+}
+nav ul li:hover{
+    transform: scale(1.2);
+}
+main{
+    height: 70%;
+    padding: 20px;
+    /* background-color: aqua; */
+    display: flex;
+    margin-top:10px;
+    /* gap:5px; */
+}
+/* main .card{
+    height:450px;
+    width: 500px;
+} */
+.hhhh{
+text-align: center;
+font-size: 45px;
+font-family: 'Playfair Display', serif;
+letter-spacing: 2px;
+/* .page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 56px;
+  letter-spacing: 2px;
+} */
+}
+span{
+    color:#C9A24D;
+}
+main .card1{
+     height:450px;
+    width: 400px;
+/* background-color:blue; */
+ margin:10px 0 0 260px;
+ background: rgba(53, 39, 30, 0.65); /* بني غامق شفاف */
+  border-radius: 12px 0px 0px 12px;
+  padding: 30px;
+  color: #fff;
+}
+main h2{
+    font-size: 33px;
+    font-weight: 700;
+    padding-bottom: 5px;
+}
+main .card1 .simpol1{
+display: flex;
+padding: 10px;
+gap:10px;
+}
+main .card1 .simpol1 .p1{
+    font-size: 20px;
+    color: #C9A24D;
+}
+main .card1 .simpol2{
+display: flex;
+padding: 10px;
+gap:10px;
+}
+main .card1 .simpol2 .p2{
+    font-size: 20px;
+    color: #C9A24D;
+}
+
+main .card1 .simpol3{
+display: flex;
+padding: 10px 10px 15px 10px;
+gap:10px;
+}
+main .card1 .simpol3 .p3{
+font-size: 20px;
+    color: #C9A24D;
+}
+main .h3{
+    font-size: 37px;
+    padding: 12px
+}
+main .card1 .followUs{
+    display: flex;
+    gap: 25px;
+    padding: 15px;
+    justify-content: center;
+}
+main .card1 .followUs .p1{
+   font-size: 60px;
+   color: rgb(38, 186, 8);
+}
+main .card1 .followUs .p2{
+   font-size: 50px;
+   background-color: blue;
+   height: 70px;
+   width: 80px;
+   color:whitesmoke ;  
+   text-align: center;
+   padding-top: 10px;
+   border-radius: 17px; 
+}
+main .card1 .followUs .p3{
+     font-size: 60px; 
+     color:whitesmoke;
+     background-image:linear-gradient(to left,rgb(177, 33, 146),rgb(222, 33, 33)) ;
+     height: 70px;
+    width: 80px;
+    text-align: center;
+    padding-top: 3px;
+    border-radius: 17px; 
+}
+main .card1 .followUs .p4{
+   font-size: 60px;
+   background-color: black;
+    height: 70px;
+    width: 80px;
+    text-align: center;
+    padding-top: 3px;
+    border-radius: 17px;  
+}
+main .card2{
+     height:450px;
+    width: 550px;
+    background: rgba(53, 39, 30, 0.65); /* بني غامق شفاف */
+  border-radius: 0px 12px 12px 0px;
+  padding: 30px;
+  color: #fff;
+/* background-color: blanchedalmond; */
+ margin:10px 0 0 0px;
+}
+main .card2 h4{
+   font-size: 35px;
+   font-weight: 700;
+   padding:0px 10px 10px 10px;
+}
+main .card2 form{
+   display: flex;
+   flex-direction: column;
+   gap:7px;
+}
+main .card2 form input{
+    height:30px;padding: 10px;
+}
+main .card2 form .inputMassage{
+    height: 100px;
+}
+main .card2 form hr{
+    width: 300px;
+    margin:7px 0 0px 90px;
+}
+main .card2 form button{
+    margin-left: 150px;
+    width: 180px;
+    height: 45px;
+    margin-top: 10px;
+    color:whitesmoke;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 15px;
+    background-color: #C9A24D;
+    box-shadow: 0 6px 15px rgba(201, 162, 77, 0.4);
+}
+main .card2 form button:hover{
+    background-color: transparent;
+    color: #b18b3a;
+    border:7PX solid color#000;
+}
+aside{
+height: 40%;
+/* background-color: aqua; */
+display: flex;
+justify-content: center;
+}
+aside .card1{
+height:200px;
+width: 370px;
+/* background-color: brown; */
+ background: rgba(53, 39, 30, 0.65); /* بني غامق شفاف */
+  border-radius: 12px 0px 0px 12px;
+  padding: 30px;
+  color: #fff;
+  border:solid 2px  #785514da;
+  border-right:solid 1px #785514aa;
+}
+aside .card1 .simpolleft1{
+    display: flex;
+    gap: 9px;
+}
+aside .card1 .simpolleft1 .p1{
+    font-size: 30px;
+    color:#C9A24D;
+    padding:0 0 7px 9px;
+}
+aside .card1 .simpolleft1 .e1{
+    padding: 8px;
+    font-size: 20px;
+}
+aside .card1 .e2{
+    font-size: 27px;
+    padding: 7px;
+    font-weight: 700;
+}
+aside .card1 .simpolleft2{
+    display: flex;
+    gap:9px;
+}
+aside .card1 .simpolleft2 .p1{
+    font-size: 30px;
+    color:#C9A24D;
+    padding:9px 0px 0px 9px;
+}
+aside .card1 .simpolleft2 .p2{
+     padding:17px 0 0 5px;
+    font-size: 20px;
+}
+aside .card2{
+height: 200px;
+width: 370px;
+/* background-color: yellow; */
+ background: rgba(53, 39, 30, 0.65); /* بني غامق شفاف */
+  border-radius: 0px 0px 0px 0px;
+  padding: 30px;
+  color: #fff;
+   border:solid 2px #785514da;
+   border-right:solid 1px #785514aa;
+    border-left:solid 1px #785514aa;
+
+}
+aside .card2 .medilsimpol{
+    display: flex;
+    gap: 15px;
+}
+aside .card2 .medilsimpol .p1{
+font-size: 30px;
+padding:0 0 0px 10px;
+color: #C9A24D;
+}
+aside .card2 .medilsimpol .p2{
+    font-size: 30px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+aside .card2 p{
+    padding: 10px 0 9px 0;
+    font-size: 25px;
+}
+aside .card3{
+height: 200px;
+width: 370px;
+/* background-color: tomato; */
+ background: rgba(53, 39, 30, 0.65); /* بني غامق شفاف */
+  border-radius: 0px 12px 12px 0px;
+  padding: 30px;
+  color: #fff;
+   border:solid 2px #785514da;
+    border-left:solid 1px #785514aa;
+}
+aside .card3 .simpolright1{
+    display: flex;
+    gap: 10px;
+}
+aside .card3 .simpolright1 .p1{
+font-size: 30px;
+padding:0 0 8px 9px;
+color: #C9A24D;
+}
+aside .card3 .simpolright1 .p2{
+font-size: 30px;
+font-weight: 700;
+}
+aside .card3 .simpolright2 p{
+    font-size: 22px;
+    font-weight: 700;
+    padding:9px 0px 0px 0px ;
+}
+aside .card3 .simpolright2 p a{
+    padding-left: 70px;
+    color: #C9A24D;
+    text-decoration: none;
+}
+footer{
+border-radius:20px;
+height: 4%;
+margin-top: 3px;
+display: flex;
+justify-content: center;
+padding-top:6px;
+}
